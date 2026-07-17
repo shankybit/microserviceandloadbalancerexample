@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: cloudServer
+
+server:
+  port: 8761
+eureka:
+  instance:
+    prefer-ip-address: false
+  client:
+    fetch-registry: false
+    register-with-eureka: false
+    enableSelfPreservation: true
