@@ -1,8 +1,8 @@
 This is a read me file.
 
-cloudServer - THis microservice is for service registry
-microserviceAPI - This service has method for load balancing and acts as entry point for any microservice running with one or many instances same or different.
-employeedb - This service receives the request from employeedb_1 with headers such a sBasic Authorization
-employeedb_1 - This microservice has a method with call -> /employee/ss -> for saving a file through employeedb microservice
+cloudServer - This microservice is for service registry - 8761
+microserviceAPI - This service has method for load balancing and acts as entry point for any microservice running with one or many instances same or different - port - 8019 - can use with parameters microservice name and id parameter to test one kind of request.
+employeedb - This service receives the request from employeedb_1 with headers such a sBasic Authorization - port - 8092
+employeedb_1 - This microservice has a method with call -> /employee/ss -> for saving a file through employeedb microservice - port - 8082
 
 Before running the both the service "employeedb_1" has to be placed in a different folder and changed to "employeedb" and then run it.
