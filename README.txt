@@ -7,3 +7,5 @@ employeedb - This service receives the request from employeedb_1 with headers su
 employeedb_1 - This microservice has a method with call -> /employee/ss -> for saving a file through employeedb microservice - port - 8082
 
 Before running the both the service "employeedb_1" has to be placed in a different folder and changed to "employeedb" and then run it.
+
+redis is to be used with mysql database named employee_directory.
